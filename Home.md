@@ -6,7 +6,7 @@ The project uses:
 
 Create a WiFi access point and provide a web server on it.
 You can remove the password parameter if you want the AP to be open.
-Do sterowania polecamy urzyć dowolną przeglądarkę w urządzeniu połaczonym z siecią tworzoną poprzez ESP.
+For control, we recommend using any browser on a device connected to the network created by ESP.
 
 
 
